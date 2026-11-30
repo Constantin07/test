@@ -21,7 +21,7 @@ repos:
       - id: terraform_tflint
 
   - repo: https://github.com/terraform-docs/terraform-docs
-    rev: v0.24.0
+    rev: v0.25.1
     hooks:
       - id: terraform-docs-go
         args:
