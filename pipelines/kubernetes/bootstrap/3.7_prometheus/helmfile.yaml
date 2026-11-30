@@ -16,7 +16,7 @@ releases:
     namespace: {{ requiredEnv "NAMESPACE" }}
     createNamespace: false
     chart: prometheus-community/kube-prometheus-stack
-    version: 92.22.0
+    version: 94.2.2
     values:
       - defaultRules:
           create: false
