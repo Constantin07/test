@@ -1,4 +1,4 @@
-FROM golang:1.13.1
+FROM golang:1.27.5
 
 ARG PROJ_ROOT=github.com/hashicorp/terraform
 ARG GOOS
