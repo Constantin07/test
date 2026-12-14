@@ -16,7 +16,7 @@ releases:
     namespace: {{ requiredEnv "NAMESPACE" }}
     createNamespace: false
     chart: gatekeeper/gatekeeper
-    version: 3.23.1
+    version: 3.24.0
     values:
       - postInstall:
           labelNamespace:
