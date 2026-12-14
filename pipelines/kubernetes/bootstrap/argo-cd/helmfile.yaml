@@ -19,6 +19,6 @@ releases:
     namespace: argocd
     createNamespace: true
     chart: argo/argo-cd
-    version: 10.20.4
+    version: 10.20.9
     values:
       - ./values.yaml
