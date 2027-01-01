@@ -1,7 +1,7 @@
 ansible-core==2.22.1
 awscli==1.46.3
 boto3==1.45.9
-cryptography==50.0.2
+cryptography==51.0.1
 Jinja2==3.1.6
 PyYAML>=6.0.5
 paramiko==5.1.0
