@@ -1,4 +1,4 @@
 PyYAML==6.0.5
 terraform-external-data==1.0.3
 kubernetes==37.0.3
-pylint==4.1.4
+pylint==4.2.1
