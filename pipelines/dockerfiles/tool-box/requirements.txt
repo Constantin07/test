@@ -1,4 +1,4 @@
-ansible-core==2.22.0
+ansible-core==2.22.1
 awscli==1.46.3
 boto3==1.45.9
 cryptography==50.0.2
